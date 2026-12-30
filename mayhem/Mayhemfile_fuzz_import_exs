@@ -1,0 +1,9 @@
+project: savantenvs/shortcircuit-xt
+target: fuzz_import_exs
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_import_exs/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_import_exs
+    libfuzzer: true
+    timeout: 30

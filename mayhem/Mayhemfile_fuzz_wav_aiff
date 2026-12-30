@@ -1,0 +1,9 @@
+project: savantenvs/shortcircuit-xt
+target: fuzz_wav_aiff
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_wav_aiff/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_wav_aiff
+    libfuzzer: true
+    timeout: 30
